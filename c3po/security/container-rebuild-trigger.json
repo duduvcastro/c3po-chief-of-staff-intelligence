@@ -1,10 +1,64 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-46747772798",
+  "artifact_name": "c3po-production-container-vulnerabilities-47020352493",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 80,
+  "finding_total": 110,
   "findings": [
     {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-107494"
+    },
+    {
       "fixed_version": "2.13.9-r5",
       "image": "database",
       "installed_version": "2.13.9-r2",
@@ -75,6 +129,87 @@
       "severity": "high",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-124709"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r32",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-140044"
     },
     {
       "fixed_version": "2.13.9-r4",
@@ -255,6 +390,114 @@
       "severity": "medium",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-107496"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-121482"
     },
     {
       "fixed_version": "2.11.0-r0",
@@ -302,6 +545,60 @@
       "vulnerability_id": "CVE-2026-1757"
     },
     {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84786"
+    },
+    {
       "fixed_version": "2.13.9-r4",
       "image": "database",
       "installed_version": "2.13.9-r2",
@@ -518,6 +815,60 @@
       "vulnerability_id": "CVE-2026-107493"
     },
     {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-84785"
+    },
+    {
       "fixed_version": "2.13.9-r4",
       "image": "database",
       "installed_version": "2.13.9-r2",
@@ -642,100 +993,19 @@
       "severity": "low",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-88823"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "backend",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "backend",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox-binsh",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "backend",
-      "installed_version": "1.37.0-r31",
-      "package": "ssl_client",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "database",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "database",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox-binsh",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "database",
-      "installed_version": "1.37.0-r31",
-      "package": "ssl_client",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "web",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox",
-      "severity": "unknown",
-      "target": "c3po/web:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "web",
-      "installed_version": "1.37.0-r31",
-      "package": "busybox-binsh",
-      "severity": "unknown",
-      "target": "c3po/web:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
-    },
-    {
-      "fixed_version": "1.37.0-r32",
-      "image": "web",
-      "installed_version": "1.37.0-r31",
-      "package": "ssl_client",
-      "severity": "unknown",
-      "target": "c3po/web:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-140044"
     }
   ],
   "fix_available": {
     "critical": 0,
-    "high": 20,
-    "low": 24,
-    "medium": 27,
-    "unknown": 9
+    "high": 35,
+    "low": 30,
+    "medium": 45,
+    "unknown": 0
   },
-  "generated_at": "2026-12-01T21:22:17.478255+00:00",
-  "remediation_key": "fc641ccd0e0d2cf482d9251aba81451dff528b5a2c9f1bf534194c60445d37cb",
-  "report_sha256": "e2df17465a0af0df8c63b333a4e36f1331c8baf5143bc875b410443fc5e91601",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/46747772798",
+  "generated_at": "2026-12-03T02:32:55.958839+00:00",
+  "remediation_key": "60f5390e9380277c3ab3b5c2333165bb91cec918821eb31bd82a97a51ce62dfc",
+  "report_sha256": "192f157f886a157ed840664098d9999710d6fe158860119a21646ec591db9b22",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/47020352493",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
