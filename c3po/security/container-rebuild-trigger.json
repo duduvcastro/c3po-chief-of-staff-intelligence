@@ -1,5 +1,5 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-47020352493",
+  "artifact_name": "c3po-production-container-vulnerabilities-47266687419",
   "dry_run": false,
   "evidence_scope": "production_runtime",
   "finding_total": 110,
@@ -398,60 +398,6 @@
       "package": "libcrypto3",
       "severity": "medium",
       "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "backend",
-      "installed_version": "3.5.9-r0",
-      "package": "libssl3",
-      "severity": "medium",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "database",
-      "installed_version": "3.5.9-r0",
-      "package": "libcrypto3",
-      "severity": "medium",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "database",
-      "installed_version": "3.5.9-r0",
-      "package": "libssl3",
-      "severity": "medium",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "web",
-      "installed_version": "3.5.9-r0",
-      "package": "libcrypto3",
-      "severity": "medium",
-      "target": "c3po/web:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "web",
-      "installed_version": "3.5.9-r0",
-      "package": "libssl3",
-      "severity": "medium",
-      "target": "c3po/web:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-120666"
-    },
-    {
-      "fixed_version": "3.5.10-r0",
-      "image": "backend",
-      "installed_version": "3.5.9-r0",
-      "package": "libcrypto3",
-      "severity": "medium",
-      "target": "c3po/backend:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-121482"
     },
     {
@@ -821,6 +767,60 @@
       "package": "libcrypto3",
       "severity": "low",
       "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "database",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "web",
+      "installed_version": "3.5.9-r0",
+      "package": "libssl3",
+      "severity": "low",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-120666"
+    },
+    {
+      "fixed_version": "3.5.10-r0",
+      "image": "backend",
+      "installed_version": "3.5.9-r0",
+      "package": "libcrypto3",
+      "severity": "low",
+      "target": "c3po/backend:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-84785"
     },
     {
@@ -998,14 +998,14 @@
   "fix_available": {
     "critical": 0,
     "high": 35,
-    "low": 30,
-    "medium": 45,
+    "low": 36,
+    "medium": 39,
     "unknown": 0
   },
-  "generated_at": "2026-12-03T02:32:55.958839+00:00",
-  "remediation_key": "60f5390e9380277c3ab3b5c2333165bb91cec918821eb31bd82a97a51ce62dfc",
-  "report_sha256": "192f157f886a157ed840664098d9999710d6fe158860119a21646ec591db9b22",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/47020352493",
+  "generated_at": "2026-12-04T04:29:08.501040+00:00",
+  "remediation_key": "055978f5f1edeab7e4da11ac131ac314cf9a732d1a10fd3aee0756e6dde25328",
+  "report_sha256": "61e4fc1deb5f6c7564d9cff679ef581d1a16ec6ef15ffeaae6c56364d09a3a6f",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/47266687419",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
