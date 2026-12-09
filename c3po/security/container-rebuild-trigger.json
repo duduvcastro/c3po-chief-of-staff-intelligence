@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-47266687419",
+  "artifact_name": "c3po-production-container-vulnerabilities-48355035661",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 110,
+  "finding_total": 126,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -59,6 +59,33 @@
       "vulnerability_id": "CVE-2026-107494"
     },
     {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119373"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119374"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119379"
+    },
+    {
       "fixed_version": "2.13.9-r5",
       "image": "database",
       "installed_version": "2.13.9-r2",
@@ -390,6 +417,60 @@
       "severity": "medium",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-107496"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119371"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119372"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119375"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119376"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119378"
+    },
+    {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119591"
     },
     {
       "fixed_version": "3.5.10-r0",
@@ -761,6 +842,15 @@
       "vulnerability_id": "CVE-2026-107493"
     },
     {
+      "fixed_version": "3.54.1-r0",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "low",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119377"
+    },
+    {
       "fixed_version": "3.5.10-r0",
       "image": "backend",
       "installed_version": "3.5.9-r0",
@@ -993,19 +1083,73 @@
       "severity": "low",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-88823"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97044"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97047"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97048"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97049"
+    },
+    {
+      "fixed_version": "1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97050"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "unknown",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97053"
     }
   ],
   "fix_available": {
     "critical": 0,
-    "high": 35,
-    "low": 36,
-    "medium": 39,
-    "unknown": 0
+    "high": 38,
+    "low": 37,
+    "medium": 45,
+    "unknown": 6
   },
-  "generated_at": "2026-12-04T04:29:08.501040+00:00",
-  "remediation_key": "055978f5f1edeab7e4da11ac131ac314cf9a732d1a10fd3aee0756e6dde25328",
-  "report_sha256": "61e4fc1deb5f6c7564d9cff679ef581d1a16ec6ef15ffeaae6c56364d09a3a6f",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/47266687419",
+  "generated_at": "2026-12-09T16:56:46.715261+00:00",
+  "remediation_key": "db474c3feccb324675af46136320207cdbfe2d1f4c0839b62d4dd0988ee21dee",
+  "report_sha256": "4642088df83dee7b2fb611865ddf4301bf42cca0d7bfa1a4158e8b635fac07ac",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/48355035661",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
