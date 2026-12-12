@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-48355035661",
+  "artifact_name": "c3po-production-container-vulnerabilities-49009837567",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 126,
+  "finding_total": 125,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -1121,15 +1121,6 @@
       "vulnerability_id": "CVE-2026-97049"
     },
     {
-      "fixed_version": "1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97050"
-    },
-    {
       "fixed_version": "1.26.12, 1.27.5",
       "image": "database",
       "installed_version": "v1.26.11",
@@ -1144,12 +1135,12 @@
     "high": 38,
     "low": 37,
     "medium": 45,
-    "unknown": 6
+    "unknown": 5
   },
-  "generated_at": "2026-12-09T16:56:46.715261+00:00",
-  "remediation_key": "db474c3feccb324675af46136320207cdbfe2d1f4c0839b62d4dd0988ee21dee",
-  "report_sha256": "4642088df83dee7b2fb611865ddf4301bf42cca0d7bfa1a4158e8b635fac07ac",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/48355035661",
+  "generated_at": "2026-12-12T18:27:15.475983+00:00",
+  "remediation_key": "0020e43dad28fa94f35d731797d3f7c931956263daaf8594d66ccdba3e45d7f0",
+  "report_sha256": "f92b94e024e505acc33306d3c990e7c7a7b82ed885ffdc60b81968f8a6e5d583",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49009837567",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
