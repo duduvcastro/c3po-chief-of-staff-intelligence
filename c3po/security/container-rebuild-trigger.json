@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-49009837567",
+  "artifact_name": "c3po-production-container-vulnerabilities-49672567068",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 125,
+  "finding_total": 139,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -1085,6 +1085,132 @@
       "vulnerability_id": "CVE-2026-88823"
     },
     {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131917"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131917"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131918"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131918"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-137717"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-137717"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-138338"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-138338"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144713"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144713"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144714"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144714"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144716"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144716"
+    },
+    {
       "fixed_version": "1.26.12, 1.27.5",
       "image": "database",
       "installed_version": "v1.26.11",
@@ -1135,12 +1261,12 @@
     "high": 38,
     "low": 37,
     "medium": 45,
-    "unknown": 5
+    "unknown": 19
   },
-  "generated_at": "2026-12-12T18:27:15.475983+00:00",
-  "remediation_key": "0020e43dad28fa94f35d731797d3f7c931956263daaf8594d66ccdba3e45d7f0",
-  "report_sha256": "f92b94e024e505acc33306d3c990e7c7a7b82ed885ffdc60b81968f8a6e5d583",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49009837567",
+  "generated_at": "2026-12-15T23:21:14.955319+00:00",
+  "remediation_key": "e7e68c0f0da92b6b5ab3ccb348167bf2e2d02e7b87261cdd8dee0755ce7a3e24",
+  "report_sha256": "86b050a2af7bcc3fb4bf1aef56c56062d4045a7937722c6c6d715f500f2e8d70",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49672567068",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
