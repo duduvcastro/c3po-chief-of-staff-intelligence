@@ -1,5 +1,5 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-49672567068",
+  "artifact_name": "c3po-production-container-vulnerabilities-49820393017",
   "dry_run": false,
   "evidence_scope": "production_runtime",
   "finding_total": 139,
@@ -345,6 +345,51 @@
       "severity": "high",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-86144"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "high",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97044"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "high",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97047"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "high",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97048"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "high",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97049"
+    },
+    {
+      "fixed_version": "1.26.12, 1.27.5",
+      "image": "database",
+      "installed_version": "v1.26.11",
+      "package": "stdlib",
+      "severity": "high",
+      "target": "usr/local/bin/gosu",
+      "vulnerability_id": "CVE-2026-97053"
     },
     {
       "fixed_version": "2.13.9-r4",
@@ -1209,64 +1254,19 @@
       "severity": "unknown",
       "target": "c3po/database:production-scan (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-144716"
-    },
-    {
-      "fixed_version": "1.26.12, 1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97044"
-    },
-    {
-      "fixed_version": "1.26.12, 1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97047"
-    },
-    {
-      "fixed_version": "1.26.12, 1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97048"
-    },
-    {
-      "fixed_version": "1.26.12, 1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97049"
-    },
-    {
-      "fixed_version": "1.26.12, 1.27.5",
-      "image": "database",
-      "installed_version": "v1.26.11",
-      "package": "stdlib",
-      "severity": "unknown",
-      "target": "usr/local/bin/gosu",
-      "vulnerability_id": "CVE-2026-97053"
     }
   ],
   "fix_available": {
     "critical": 0,
-    "high": 38,
+    "high": 43,
     "low": 37,
     "medium": 45,
-    "unknown": 19
+    "unknown": 14
   },
-  "generated_at": "2026-12-15T23:21:14.955319+00:00",
-  "remediation_key": "e7e68c0f0da92b6b5ab3ccb348167bf2e2d02e7b87261cdd8dee0755ce7a3e24",
-  "report_sha256": "86b050a2af7bcc3fb4bf1aef56c56062d4045a7937722c6c6d715f500f2e8d70",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49672567068",
+  "generated_at": "2026-12-16T14:32:11.258247+00:00",
+  "remediation_key": "afbda5305af1ca6ff6a956f24b9b052f573978c159fa3e6d566fc207a511f668",
+  "report_sha256": "1fe083411abb3e41263bab0698ec7fa3d0920ff9298131add157e4d16a9067b8",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49820393017",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
