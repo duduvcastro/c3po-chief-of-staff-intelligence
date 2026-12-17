@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-49820393017",
+  "artifact_name": "c3po-production-container-vulnerabilities-50026240251",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 139,
+  "finding_total": 158,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -86,6 +86,15 @@
       "vulnerability_id": "CVE-2026-119379"
     },
     {
+      "fixed_version": "3.54.1-r1",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-119586"
+    },
+    {
       "fixed_version": "2.13.9-r5",
       "image": "database",
       "installed_version": "2.13.9-r2",
@@ -158,6 +167,24 @@
       "vulnerability_id": "CVE-2026-124709"
     },
     {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-137717"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-137717"
+    },
+    {
       "fixed_version": "1.37.0-r32",
       "image": "backend",
       "installed_version": "1.37.0-r31",
@@ -237,6 +264,87 @@
       "severity": "high",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-140044"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
+    },
+    {
+      "fixed_version": "1.37.0-r33",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "high",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38754"
     },
     {
       "fixed_version": "2.13.9-r4",
@@ -590,6 +698,42 @@
       "vulnerability_id": "CVE-2026-128241"
     },
     {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131917"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131917"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131918"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-131918"
+    },
+    {
       "fixed_version": "2.11.0-r0",
       "image": "web",
       "installed_version": "2.10.0-r0",
@@ -597,6 +741,60 @@
       "severity": "medium",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-134703"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-138338"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-138338"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144714"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144714"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144716"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144716"
     },
     {
       "fixed_version": "2.13.9-r5",
@@ -615,6 +813,87 @@
       "severity": "medium",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-1757"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "backend",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "database",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "busybox-binsh",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
+    },
+    {
+      "fixed_version": "1.37.0-r34",
+      "image": "web",
+      "installed_version": "1.37.0-r31",
+      "package": "ssl_client",
+      "severity": "medium",
+      "target": "c3po/web:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-38753"
     },
     {
       "fixed_version": "3.5.10-r0",
@@ -1136,78 +1415,6 @@
       "package": "krb5-libs",
       "severity": "unknown",
       "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-131917"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-131917"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-131918"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-131918"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-137717"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-137717"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-138338"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-138338"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-144713"
     },
     {
@@ -1218,55 +1425,19 @@
       "severity": "unknown",
       "target": "c3po/database:production-scan (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-144713"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144714"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144714"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144716"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144716"
     }
   ],
   "fix_available": {
     "critical": 0,
-    "high": 43,
+    "high": 55,
     "low": 37,
-    "medium": 45,
-    "unknown": 14
+    "medium": 64,
+    "unknown": 2
   },
-  "generated_at": "2026-12-16T14:32:11.258247+00:00",
-  "remediation_key": "afbda5305af1ca6ff6a956f24b9b052f573978c159fa3e6d566fc207a511f668",
-  "report_sha256": "1fe083411abb3e41263bab0698ec7fa3d0920ff9298131add157e4d16a9067b8",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/49820393017",
+  "generated_at": "2026-12-17T10:00:15.762882+00:00",
+  "remediation_key": "394151fb68a8d00e4193b7025bea46ca201a935a46773f5fc9d85a8bef5b8859",
+  "report_sha256": "698e413273c620f818776112cf3e30cf7784432c26de2596a70831aac59d2530",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/50026240251",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
