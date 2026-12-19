@@ -1,5 +1,5 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-50269215622",
+  "artifact_name": "c3po-production-container-vulnerabilities-50470145479",
   "dry_run": false,
   "evidence_scope": "production_runtime",
   "finding_total": 185,
@@ -848,6 +848,24 @@
       "package": "krb5-libs",
       "severity": "medium",
       "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144713"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-144713"
+    },
+    {
+      "fixed_version": "1.22.4-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "medium",
+      "target": "c3po/backend:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-144714"
     },
     {
@@ -1650,37 +1668,19 @@
       "severity": "low",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-88823"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "backend",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/backend:production (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144713"
-    },
-    {
-      "fixed_version": "1.22.4-r0",
-      "image": "database",
-      "installed_version": "1.22.3-r0",
-      "package": "krb5-libs",
-      "severity": "unknown",
-      "target": "c3po/database:production-scan (alpine 3.24.1)",
-      "vulnerability_id": "CVE-2026-144713"
     }
   ],
   "fix_available": {
     "critical": 0,
     "high": 64,
     "low": 46,
-    "medium": 73,
-    "unknown": 2
+    "medium": 75,
+    "unknown": 0
   },
-  "generated_at": "2026-12-18T09:47:05.936979+00:00",
-  "remediation_key": "52af24ad7727fe40d5bb181e0053617e8a6e2750a9d1580b77831c36e3d13408",
-  "report_sha256": "2a4a25ed891c13e8946646ece77a2bc7bb18c1db4901531f15e37157a558e658",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/50269215622",
+  "generated_at": "2026-12-19T09:22:58.117529+00:00",
+  "remediation_key": "3201297f321c2a7aaf87dad0c58b004598d938c385f565b9c9f9d83f51482b2f",
+  "report_sha256": "5ebfb31d07221557e01f10a538d20db710a80c0ffa9b5ccde180f694822cfef4",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/50470145479",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
