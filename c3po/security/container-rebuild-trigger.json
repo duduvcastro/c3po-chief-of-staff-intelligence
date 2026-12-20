@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-50470145479",
+  "artifact_name": "c3po-production-container-vulnerabilities-50607708760",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 185,
+  "finding_total": 187,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -1668,6 +1668,24 @@
       "severity": "low",
       "target": "c3po/web:production (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-88823"
+    },
+    {
+      "fixed_version": "1.22.5-r0",
+      "image": "backend",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-155441"
+    },
+    {
+      "fixed_version": "1.22.5-r0",
+      "image": "database",
+      "installed_version": "1.22.3-r0",
+      "package": "krb5-libs",
+      "severity": "unknown",
+      "target": "c3po/database:production-scan (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-155441"
     }
   ],
   "fix_available": {
@@ -1675,12 +1693,12 @@
     "high": 64,
     "low": 46,
     "medium": 75,
-    "unknown": 0
+    "unknown": 2
   },
-  "generated_at": "2026-12-19T09:22:58.117529+00:00",
-  "remediation_key": "3201297f321c2a7aaf87dad0c58b004598d938c385f565b9c9f9d83f51482b2f",
-  "report_sha256": "5ebfb31d07221557e01f10a538d20db710a80c0ffa9b5ccde180f694822cfef4",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/50470145479",
+  "generated_at": "2026-12-20T09:31:07.793524+00:00",
+  "remediation_key": "d9f4da35412e5efdc2ae8f929578810974d1833eb4a010479ea36e9495da456d",
+  "report_sha256": "2697be99fcd24fbe2a6f4fed8c653c523afab1015c07e0b98669dc84596750dd",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/50607708760",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
