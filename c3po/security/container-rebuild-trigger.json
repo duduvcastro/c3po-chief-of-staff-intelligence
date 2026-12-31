@@ -1,8 +1,8 @@
 {
-  "artifact_name": "c3po-production-container-vulnerabilities-51033239060",
+  "artifact_name": "c3po-production-container-vulnerabilities-52953841066",
   "dry_run": false,
   "evidence_scope": "production_runtime",
-  "finding_total": 187,
+  "finding_total": 189,
   "findings": [
     {
       "fixed_version": "3.5.10-r0",
@@ -363,6 +363,24 @@
       "severity": "high",
       "target": "c3po/database:production-scan (alpine 3.24.1)",
       "vulnerability_id": "CVE-2026-144713"
+    },
+    {
+      "fixed_version": "3.54.1-r2",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-154739"
+    },
+    {
+      "fixed_version": "3.54.1-r2",
+      "image": "backend",
+      "installed_version": "3.53.4-r0",
+      "package": "sqlite-libs",
+      "severity": "high",
+      "target": "c3po/backend:production (alpine 3.24.1)",
+      "vulnerability_id": "CVE-2026-154740"
     },
     {
       "fixed_version": "1.37.0-r33",
@@ -1690,15 +1708,15 @@
   ],
   "fix_available": {
     "critical": 0,
-    "high": 65,
+    "high": 67,
     "low": 46,
     "medium": 74,
     "unknown": 2
   },
-  "generated_at": "2026-12-22T10:25:18.315211+00:00",
-  "remediation_key": "0dfa9ed230fbb54b059a602645aec09259571e73ed56c0fdd642bacb6ca24551",
-  "report_sha256": "0e31d3a973972c3c07be16941b0fd06e5d60283dcaf6f52339929e9fbe97e1c6",
-  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/51033239060",
+  "generated_at": "2026-12-31T11:11:49.089941+00:00",
+  "remediation_key": "dc258cd723530756ce7e9474faecc448b24558315227a7f25383d9f85ee41c1f",
+  "report_sha256": "8b78346558fe228db311f62aa08ba5a9566c36432bcda4a2559d85ba401fb072",
+  "run_url": "https://github.com/duduvcastro/c3po-chief-of-staff-intelligence/actions/runs/52953841066",
   "schema": "C3PO_CONTAINER_REMEDIATION_TRIGGER-v1",
   "source_revision": "1c51896511873b0b5eb5ade18f8f5b613daa6dc9"
 }
